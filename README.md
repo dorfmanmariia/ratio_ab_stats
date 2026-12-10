@@ -39,4 +39,3 @@ Run all cells from the repository root. The notebook generates the data, runs th
 - [`figures/ru/`](figures/ru/) — the same figures in Russian
 - [`results/`](results/) — Monte Carlo summaries in CSV format
 
-The experiments use synthetic Gaussian data, a single stratum and independent buckets. They illustrate statistical mechanisms rather than benchmark a production implementation. The regression experiment uses a deliberately large effect and strong pre-period covariates to make the variance problem visible.
